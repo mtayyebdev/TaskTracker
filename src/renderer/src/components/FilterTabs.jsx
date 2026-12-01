@@ -1,5 +1,5 @@
 export default function FilterTabs({ options, value, onChange }) {
-  const index = options.findIndex((o) => o.value === value);
+  const index = options.findIndex((o) => o.value === value)
   return (
     <div className="tabs" role="tablist" style={{ "--count": options.length, "--i": index }}>
       <span className="tabs__pill" />
